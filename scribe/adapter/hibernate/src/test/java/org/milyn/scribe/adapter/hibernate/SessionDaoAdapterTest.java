@@ -16,7 +16,7 @@
 package org.milyn.scribe.adapter.hibernate;
 
 import static org.junit.Assert.assertSame;
-import org.hibernate.Query;
+import org.hibernate.query.Query;
 import org.hibernate.Session;
 import org.milyn.scribe.adapter.hibernate.test.util.BaseTestCase;
 import static org.mockito.Matchers.anyString;

@@ -7,7 +7,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 
 <groupId>org.milyn</groupId>
 <artifactId>smooks-parent</artifactId>
-<version>1.7.2</version>
+<version>1.7.3</version>
 <packaging>pom</packaging>
 <name>Milyn :: Smooks</name>
 <url>http://www.smooks.org</url>
@@ -44,7 +44,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 
   <activemq.plugin.version>5.7.0</activemq.plugin.version>
   <activemq.version>5.9.0</activemq.version>
-  <ant.version>1.9.4</ant.version>
+  <ant.version>1.10.11</ant.version>
   <antlr.version>3.5.2</antlr.version>
 
   <camel.version>2.12.4</camel.version>
@@ -54,12 +54,12 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
   <drools.version>5.1.1</drools.version>
   <dtdparser.version>1.21</dtdparser.version>
 
-  <freemarker.version>2.3.21</freemarker.version>
+  <freemarker.version>2.3.30</freemarker.version>
 
   <groovy.version>2.4.4</groovy.version>
 
   <hamcrest-all.version>1.3</hamcrest-all.version>
-  <hibernate-core.version>4.3.8.Final</hibernate-core.version>
+  <hibernate-core.version>5.4.24.Final</hibernate-core.version>
   <hsqldb.version>1.8.0.7</hsqldb.version>
 
   <ibatis-sqlmap.version>2.3.0</ibatis-sqlmap.version>
@@ -67,7 +67,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
   <jackson-core-lgpl.version>1.0.1</jackson-core-lgpl.version>
   <javassist.version>3.11.0.GA</javassist.version>
   <javax.transaction.version>1.1</javax.transaction.version>
-  <jaxen.version>1.1.1</jaxen.version>
+  <jaxen.version>1.1.6</jaxen.version>
   <jdom2.version>2.0.5</jdom2.version>
   <jgoodies.forms.version>1.2.1</jgoodies.forms.version>
   <jgoodies.looks.version>2.2.0</jgoodies.looks.version>
@@ -84,7 +84,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
   <mockobjects-j1.4-j2ee1.3.version>0.07</mockobjects-j1.4-j2ee1.3.version>
   <mvel.version>2.2.4.Final</mvel.version>
 
-  <ognl.version>3.0.9</ognl.version>
+  <ognl.version>3.0.12</ognl.version>
   <opencsv.version>2.3</opencsv.version>
   <org.osgi.core.version>1.4.0</org.osgi.core.version>
   <ow2.opencsv.version>1.0.36</ow2.opencsv.version>
@@ -106,11 +106,11 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 
   <testng.version>6.8.21</testng.version>
 
-  <xalan.version>2.7.1</xalan.version>
+  <xalan.version>2.7.3</xalan.version>
   <xerces.version>2.9.1</xerces.version>
   <xml_apis.version>1.3.02</xml_apis.version>
   <xmlunit.version>1.6</xmlunit.version>
-  <xstream.version>1.4.7</xstream.version>
+  <xstream.version>1.4.21</xstream.version>
 </properties>
 
 <dependencyManagement>
@@ -521,7 +521,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
     <dependency>
       <groupId>org.yaml</groupId>
       <artifactId>snakeyaml</artifactId>
-      <version>1.14</version>
+      <version>2.0</version>
     </dependency>
 
     <dependency>
@@ -1198,11 +1198,11 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 <!--</snapshotRepository>-->
 <!--</distributionManagement>-->
 
-<distributionManagement>
-  <repository>
-    <id>github</id>
-    <name>GitHub Packages</name>
-    <url>https://maven.pkg.github.com/BrianZhao-WellSky/smooks-1.7.2-common-lang3</url>
-  </repository>
-</distributionManagement>
+<!--<distributionManagement>-->
+<!--  <repository>-->
+<!--    <id>github</id>-->
+<!--    <name>GitHub Packages</name>-->
+<!--    <url>https://maven.pkg.github.com/BrianZhao-WellSky/smooks-1.7.1-common-lang3</url>-->
+<!--  </repository>-->
+<!--</distributionManagement>-->
 </project>
