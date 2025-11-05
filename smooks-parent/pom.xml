@@ -7,7 +7,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 
 <groupId>org.milyn</groupId>
 <artifactId>smooks-parent</artifactId>
-<version>1.7.1</version>
+<version>1.7.2</version>
 <packaging>pom</packaging>
 <name>Milyn :: Smooks</name>
 <url>http://www.smooks.org</url>
@@ -1202,7 +1202,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
   <repository>
     <id>github</id>
     <name>GitHub Packages</name>
-    <url>https://maven.pkg.github.com/BrianZhao-WellSky/smooks-1.7.1-common-lang3</url>
+    <url>https://maven.pkg.github.com/BrianZhao-WellSky/smooks-1.7.2-common-lang3</url>
   </repository>
 </distributionManagement>
 </project>
