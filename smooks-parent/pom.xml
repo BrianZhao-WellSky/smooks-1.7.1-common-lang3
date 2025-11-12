@@ -7,7 +7,7 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
 
 <groupId>org.milyn</groupId>
 <artifactId>smooks-parent</artifactId>
-<version>1.7.3</version>
+<version>1.7.5</version>
 <packaging>pom</packaging>
 <name>Milyn :: Smooks</name>
 <url>http://www.smooks.org</url>
@@ -473,6 +473,11 @@ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xs
     <dependency>
       <groupId>xalan</groupId>
       <artifactId>xalan</artifactId>
+      <version>${xalan.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>xalan</groupId>
+      <artifactId>serializer</artifactId>
       <version>${xalan.version}</version>
     </dependency>
 

@@ -7,7 +7,7 @@
   <parent>
     <groupId>org.milyn</groupId>
     <artifactId>smooks-examples-parent</artifactId>
-    <version>1.7.3</version>
+    <version>1.7.5</version>
     <relativePath>../parent/pom.xml</relativePath>
   </parent>
 
@@ -34,6 +34,10 @@
     <dependency>
       <groupId>xalan</groupId>
       <artifactId>xalan</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>xalan</groupId>
+      <artifactId>serializer</artifactId>
     </dependency>
 
     <!-- dependency>
